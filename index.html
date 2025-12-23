@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>MARINA FLEET</title>
+</head>
+<body> 
+<nav class="navbar">
+  <div class="logo-area">
+    <img src="Images/Logo.jpg" style="width: 100px; height: 52px; padding-left: 10px;">
+  </div>
+
+  <div class="menu-toggle" id="menuToggle">☰</div>
+
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#fleets">Fleet</a></li>
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#sitemap-section">Site Map</a></li>
+  </ul>
+</nav>
+
+<section id="home">
+  <div class="carousel">
+    <div class="slides">
+      <div class="slide"><img src="Images/slider-img1.jpg"></div>
+      <div class="slide"><img src="Images/slider-img2.jpg"></div>
+      <div class="slide"><img src="Images/slider-img3.jpg"></div>
+    </div>
+    <button class="prev">❮</button>
+    <button class="next">❯</button>
+  </div>
+</section>
+  <section id="fleets">
+  <div class="container">
+    <div class="header">
+      <h1 style="margin-top: 20px;color: #002F5E; font-family: 'Raleway', sans-serif; font-size: 38px; "> Fleet Collection</h1>
+      <div class="fleet-filter">
+        <button style="margin-top: 20px;" class="btn active" onclick="filterFleet('all', this)">All</button>
+        <button style="margin-top: 20px;" class="btn" onclick="filterFleet('luxury', this)">Luxury</button>
+        <button style="margin-top: 20px;" class="btn" onclick="filterFleet('sailing', this)">Sailing</button>
+        <button style="margin-top: 20px;" class="btn" onclick="filterFleet('fishing', this)">Fishing</button>
+      </div>
+    </div>
+  <div class="row">
+  <div class="fleet-card" data-cat="luxury">
+    <div class="card-2">
+      <img src="Images/luxury-img3.jpg">
+      <div class="card-body">
+        <h3>SEA SERENITY</h3>
+         <h6 style="margin-top: 15px;" class="small">Chartar: Rs 30,000 <br>Per hour</h6>
+        <button style="float: right; margin-bottom: 13px;" class="btn" onclick="openModal('SEA SERENITY')">Specs</button>
+      </div>
+    </div>
+  </div>
+  <div class="fleet-card" data-cat="luxury">
+    <div class="card-2">
+      <img src="Images/luxury-img4.jpg">
+      <div class="card-body">
+        <h3>OCEAN MAJESTY</h3>
+        <h6 style="margin-top: 15px;"  class="small">Chartar: Rs 60,000-90,000 <br>Per day</h6>
+        <button style="float: right; margin-bottom: 13px;" class="btn" onclick="openModal('OCEAN MAJESTY')">Specs</button>
+      </div>
+    </div>
+  </div>
+  <div class="fleet-card" data-cat="sailing">
+    <div class="card-2">
+      <img src="Images/sailing-img1.jpg">
+      <div class="card-body">
+        <h3>WIND WHISPERER</h3>
+        <h6 style="margin-top: 15px;"  class="small">Chartar: Rs 32,000 <br>Per hour</h6>
+        <button style="float: right; margin-bottom: 13px;" class="btn" onclick="openModal('WIND WHISPERER')">Specs</button>
+      </div>
+    </div>
+  </div>
+  <div class="fleet-card" data-cat="sailing">
+    <div class="card-2">
+      <img src="Images/sailing-img2.jpg">
+      <div class="card-body">
+        <h3>SEA VOYAGE</h3>
+        <h6 style="margin-top: 15px;"  class="small">Chartar: Rs 20,000-30,000 <br>Per day</h6>
+        <button style="float: right; margin-bottom: 13px;" class="btn" onclick="openModal('SEA VOYAGE')">Specs</button>
+      </div>
+    </div>
+  </div>
+  <div class="fleet-card" data-cat="fishing">
+    <div class="card-2">
+      <img src="Images/fishing-img1.jpg">
+      <div class="card-body">
+        <h3>OCEAN HUNTER</h3>
+        <h6 style="margin-top: 15px;"  class="small">Chartar: Rs 38,000 <br>Per day</h6>
+        <button style="float: right; margin-bottom: 13px;" class="btn" onclick="openModal('OCEAN HUNTER')">Specs</button>
+      </div>
+    </div>
+  </div>
+  <div class="fleet-card" data-cat="fishing">
+    <div class="card-2">
+      <img src="Images/fishing-img2.jpg">
+      <div class="card-body">
+        <h3>BLUE FIN</h3>
+        <h6 style="margin-top: 15px;"  class="small">Chartar: Rs 20,000-48,000 <br>Per hour</h6>
+        <button style="float: right; margin-bottom: 13px;" class="btn" onclick="openModal('BLUE FIN')">Specs</button>
+      </div>
+    </div>
+  </div>
+  <div class="fleet-card" data-cat="luxury">
+    <div class="card-2">
+      <img src="Images/luxury-img2.jpg">
+      <div class="card-body">
+        <h3>AQUA ROYALE</h3>
+        <h6 style="margin-top: 15px;"  class="small">Chartar: Rs 200,000-250,000 <br>Per day</h6>
+        <button style="float: right; margin-bottom: 13px;" class="btn" onclick="openModal('AQUA ROYALE')">Specs</button>
+      </div>
+    </div>
+  </div>
+  <div class="fleet-card" data-cat="luxury">
+    <div class="card-2">
+      <img src="Images/Luxury-img1.jpg">
+      <div class="card-body">
+        <h3>GOLDEN HORIZON</h3>
+        <h6 style="margin-top: 15px;"  class="small">Chartar: Rs 50,000 <br>Per hour</h6>
+        <button style="float: right; margin-bottom: 13px;" class="btn" onclick="openModal('GOLDEN HORIZON')">Specs</button>
+      </div>
+    </div>
+  </div>
+  <div class="fleet-card" data-cat="sailing">
+    <div class="card-2">
+      <img src="Images/sailing-img3.jpg">
+      <div class="card-body">
+        <h3>FREEDOM SAIL</h3>
+        <h6 style="margin-top: 15px;"  class="small">Chartar: Rs 55,000 <br>Per hour</h6>
+        <button style="float: right; margin-bottom: 13px;" class="btn" onclick="openModal('FREEDOM SAIL')">Specs</button>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+<div class="modal" id="fleetModal">
+  <div class="modal-box">
+    <span class="close" onclick="closeModal()">×</span>
+    <h3 id="modalTitle"></h3>
+    <ul>
+      <li>✔ Capacity: 10 Persons</li>
+      <li>✔ Music System</li>
+      <li>✔ Life Jackets</li>
+      <li>✔ Captain Included</li>
+    </ul>
+  </div>
+</div>
+<section id="about">
+     <h1 class="about-heading">About Us</h1>
+  <div class="about-container">
+    <div class="about-card">
+      <div class="about-box">
+        <div class="about-content">
+          <h3>Who We Are</h3>
+          <p>
+          Marina Fleet was founded with a passion for delivering exceptional marine experiences.
+          From our humble beginnings,we have grown into a trusted name.
+          </p>
+          <a href="#" style="background-color: #b6bece; color: #002F5E;">Read More</a>
+        </div>
+      </div>
+    </div>
+    <div class="about-card">
+      <div class="about-box">
+        <div class="about-content">
+          <h3>Our Team</h3>
+          <p>
+          Our team consists of experienced professionals &  customer service experts.
+           Their dedication ensures that every client receives premium experience.
+          </p>
+          <a href="#"  style="background-color:  #b6bece; color: #002F5E;">Read More</a>
+        </div>
+      </div>
+    </div>
+    <div class="about-card">
+      <div class="about-box">
+        <div class="about-content">
+          <h3>Why Choose Us</h3>
+          <p>
+          Our state-of-the-art fleet is meticulously maintained to ensure comfort and reliability.
+           We go above and beyond to deliver seamless, memorable journeys.
+          </p>
+          <a href="#"  style="background-color:  #b6bece; color: #002F5E;">Read More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="gallery">
+  <div id="gallery-wrap">
+    <div id="gallery-heading">
+      <h1 style="font-size: 40px; margin-top: 0px; color: #002F5E; font-family: 'Ubuntu', sans-serif;" >Gallery</h1>
+    </div>
+    <ul id="gallery-list">
+      <!-- ===== GROUP 1 (6 CARDS | 3 + 3) ===== -->
+<li class="gallery-item gallery-group-1"><figure><img class="gallery-image" src="Images/gallery-img1.jpg"><h3 class="gallery-title">Adventure awaits on the water.</h3><figcaption class="gallery-caption"><a class="gallery-anchor" href="#">View</a></figcaption></figure></li>
+<li class="gallery-item gallery-group-1"><figure><img class="gallery-image" src="Images/gallery-img4.jpg"><h3 class="gallery-title">Golden hour on deck.</h3><figcaption class="gallery-caption"><a class="gallery-anchor" href="#">View</a></figcaption></figure></li>
+<li class="gallery-item gallery-group-1"><figure><img class="gallery-image" src="Images/gallery-img2.jpg"><h3 class="gallery-title">Ready for watersports.</h3><figcaption class="gallery-caption"><a class="gallery-anchor" href="#">View</a></figcaption></figure></li>
+<li class="gallery-item gallery-group-1"><figure><img class="gallery-image" src="Images/gallery-img5.jpg"><h3 class="gallery-title">Enjoy the ultimate day out.</h3><figcaption class="gallery-caption"><a class="gallery-anchor" href="#">View</a></figcaption></figure></li>
+<li class="gallery-item gallery-group-1"><figure><img class="gallery-image" src="Images/gallery-img3.jpg"><h3 class="gallery-title">A luxurious seafood dinner.</h3><figcaption class="gallery-caption"><a class="gallery-anchor" href="#">View</a></figcaption></figure></li>
+<li class="gallery-item gallery-group-1"><figure><img class="gallery-image" src="Images/gallery-img6.jpg"><h3 class="gallery-title"> Create Unforgettable moments.</h3><figcaption class="gallery-caption"><a class="gallery-anchor" href="#">View</a></figcaption></figure></li>
+    </ul>
+  </div>
+</section>
+<section id="faq">
+    <div class="faq-title">
+        <h1 style="color: #002F5E; font-size: 35px;">Frequently Asked Questions</h1>
+    </div>
+    <div class="faq-search">
+        <input type="text" id="faqSearch" placeholder="Search your question...">
+    </div>
+    <div class="faq-box">
+        <div class="faq-question">
+            What services does Marina Fleet provide?
+            <span>›</span>
+        </div>
+        <div class="faq-answer">
+            Marina Fleet provides vessel management, docking services,
+            marine logistics, and maintenance solutions.
+        </div>
+    </div>
+    <div class="faq-box">
+        <div class="faq-question">
+            Is your fleet available for international operations?
+            <span>›</span>
+        </div>
+        <div class="faq-answer">
+            Yes, our fleet operates nationally and internationally.
+        </div>
+    </div>
+    <div class="faq-box">
+        <div class="faq-question">
+            How can I request a service or quotation?
+            <span>›</span>
+        </div>
+        <div class="faq-answer">
+            You can request a quotation via our website contact form.
+        </div>
+    </div>
+    <div class="faq-box">
+        <div class="faq-question">
+          How early should I make a booking?
+            <span>›</span>
+        </div>
+        <div class="faq-answer">
+           We recommend booking in advance to ensure availability, especially during peak seasons.
+        </div>
+        <div class="faq-cta">
+      <p>Still have questions?</p>
+      <a href="#contact" class="cta-btn">Contact Us</a>
+  </div>
+    </div>
+</section>
+ <section id="reviews" style="padding: 30px 10px;">
+    <div class="reviews-title">
+        <h1>What Our Clients Say</h1>
+    </div>
+    <div class="slider" id="reviewSlider">
+        <div class="reviews-track" id="reviewsTrack">
+            <div class="review-card">
+                <p class="review-text">
+                    Marina Fleet delivered exceptional service and reliable
+                    marine operations support.
+                </p>
+                <div class="client">
+                    <img src="Images/client-img1.jpg">
+                    <div class="client-info">
+                        <h3 style="color: #002F5E;">Leeza Martin</h3>
+                        <span style="color: black;">Shipping Manager</span>
+                    </div>
+                </div>
+                <div class="stars" style="color:#002F5E ;">★★★★★</div>
+            </div>
+            <div class="review-card">
+                <p class="review-text">
+                    Professional team, excellent fleet management,
+                    and outstanding 24/7 support.
+                </p>
+                <div class="client">
+                    <img src="Images/client-img2.jpg" style="margin-top: 23px;">
+                    <div class="client-info">
+                      <h3 style="margin-top: 24px;color: #002F5E;">Sarah Johspe</h3>
+                        <span style="color: black;">Operations Director</span>
+                    </div>
+                </div>
+                    <div class="stars" style="margin-top: 15px; color:#002F5E ;">★★★★★</div>
+            </div>
+            <div class="review-card">
+                <p class="review-text">
+                    We trust Marina Fleet for all our international
+                    marine operations.
+                </p>
+                <div class="client">
+                    <img src="Images/client-img3.jpg" style="margin-top: 23px;">
+                    <div class="client-info">
+                        <h3 style="margin-top: 24px;color: #002F5E;">Teresa Peter</h3>
+                        <span  style="color: black;">Fleet Supervisor</span>
+                    </div>
+                </div>
+                <div class="stars" style="margin-top: 15px; color:#002F5E ;">★★★★☆</div>
+            </div>
+            <div class="review-card">
+                <p class="review-text">
+                    Their response time is outstanding, and they ensure
+                    safety in all operations.
+                </p>
+                <div class="client">
+                    <img src="Images/client-img4.jpg" style="margin-top: 23px;">
+                    <div class="client-info">
+                        <h3 style="margin-top: 24px; color: #002F5E;">John Elbert</h3>
+                        <span style="color: black;">Marine Operations</span>
+                    </div>
+                </div>
+                <div class="stars" style="margin-top: 15px; color: #002F5E;">★★★★★</div>
+            </div>
+            <div class="review-card">
+                <p class="review-text">
+                    Extremely professional and knowledgeable team.
+                    Highly recommended.
+                </p>
+                <div class="client">
+                    <img src="Images/client-img6.jpg" style="margin-top: 23px;">
+                    <div class="client-info">
+                        <h3 style="margin-top: 24px; color: #002F5E;">Emma Johnson</h3>
+                        <span style="color: black;">Fleet Manager</span>
+                    </div>
+                </div>
+                <div class="stars" style="margin-top: 15px; color: #002F5E;">★★★★★</div>
+            </div>
+            <div class="review-card">
+                <p class="review-text">
+                    Reliable, efficient, and highly professional. Always
+                    delivers on time.
+                </p>
+                <div class="client">
+                    <img src="Images/client-img5.jpg" style="margin-top: 23px;">
+                    <div class="client-info">
+                        <h3 style="margin-top: 24px;color: #002F5E;">Michael Smith</h3>
+                        <span style="color: black;">Logistics Head</span>
+                    </div>
+                </div>
+                <div class="stars" style="margin-top: 15px;color: #002F5E;">★★★★☆</div>
+            </div>
+        </div>
+    </div>
+    <div class="dots" id="reviewDots"></div>
+    <div class="review-form-container">
+        <h3 style="color: #002F5E;">Share your Experience</h3>
+        <form id="customerReviewForm">
+            <input type="text" id="customerName" placeholder="Your Name" required style="background: #E5E7EB">
+            <input type="text" id="customerRole" placeholder="Your Role / Title" required style="background: #E5E7EB">
+            <textarea id="customerReview" placeholder="Write your review here..." rows="4" required style="background:  #E5E7EB"></textarea>
+            <div class="star-selector">
+                <label>
+                    <input type="radio" name="stars" value="1" required>★
+                </label>
+                <label>
+                    <input type="radio" name="stars" value="2">★★
+                </label>
+                <label>
+                    <input type="radio" name="stars" value="3">★★★
+                </label>
+                <label>
+                    <input type="radio" name="stars" value="4">★★★★
+                </label>
+                <label>
+                    <input type="radio" name="stars" value="5">★★★★★
+                </label>
+            </div>
+            <button type="submit">Submit Review</button>
+        </form>
+        <div id="reviewNotification" class="review-notification"></div>
+    </div>
+</section>
+
+<section id="contact" style="padding: 40px 20px;">
+  <div class="contact-container">
+    <h1 class="contact-heading" style="margin-top: 40px;">Contact & Booking</h1>
+    <p class="contact-subtitle" style="margin-bottom: 40px;">Book your luxury yacht or boat with ease</p>
+    <div class="contact-wrapper">
+      <div class="contact-form">
+        <form id="bookingForm">
+          <div class="input-group">
+            <input type="text" required>
+            <label>Full Name</label>
+          </div>
+          <div class="input-group">
+            <input type="email" required>
+            <label>Email Address</label>
+          </div>
+          <div class="input-group">
+            <input type="tel" required>
+            <label>Phone Number</label>
+          </div>
+          <div class="input-group">
+            <select required>
+              <option value="" style="color: black;" ></option>
+              <option style="color: black;">Luxury Yacht</option>
+              <option style="color: black;"> Sailing Boat</option>
+              <option style="color: black;">Fishing Boat</option>
+            </select>
+            <label>Select Boat Type</label>
+          </div>
+          <div class="input-group">
+            <textarea rows="4" required></textarea>
+            <label>Message / Booking Details</label>
+          </div>
+          <button type="submit" class="contact-btn">Send</button>
+        </form>
+      </div>
+      <div class="contact-map">
+       <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3619.902628623029!2d67.024241!3d24.867174999999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33e6b1566c46f%3A0x65318f4eb62c7aa8!2sAptech%20Learning%20Garden%20Center!5e0!3m2!1sen!2s!4v1766290015831!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+       </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="marina-ad" style="padding: 60px 50px;">
+  <div class="ad-header" >
+    <h1 style="color: #002F5E;">Our World-Class Facilities</h1>
+    <p>
+      This section highlights the wide range of facilities provided by Marina Fleet,
+      designed to enhance comfort, safety, and overall experience on the water.
+      Every facility is carefully curated to meet the highest marine standards.
+    </p>
+  </div>
+  <div class="ad-features">
+    <div class="feature-box">
+      <div class="feature-icon">⛵</div>
+      <h3>Luxury Fleet</h3>
+      <p>A modern collection of yachts and boats designed with elegance and advanced technology.</p>
+    </div>
+    <div class="feature-box">
+      <div class="feature-icon">👨‍✈️</div>
+      <h3>Experienced Crew</h3>
+      <p>Certified professionals ensuring smooth sailing and premium onboard service.</p>
+    </div>
+    <div class="feature-box">
+      <div class="feature-icon">🛟</div>
+      <h3>Safety & Reliability</h3>
+      <p>Modern safety systems and regular maintenance for worry-free journeys.</p>
+    </div>
+    <div class="feature-box">
+      <div class="feature-icon">📍</div>
+      <h3>Custom Destinations</h3>
+      <p>Flexible routes and tailored plans for leisure, events, and celebrations.</p>
+    </div>
+    <div class="feature-box">
+      <div class="feature-icon">🍽️</div>
+      <h3>Onboard Comfort</h3>
+      <p>Premium seating, dining, and entertainment designed for relaxation.</p>
+    </div>
+    <div class="feature-box">
+      <div class="feature-icon">📞</div>
+      <h3>24/7 Support</h3>
+      <p>Dedicated customer assistance available anytime for bookings and requests.</p>
+    </div>
+  </div>
+  <div class="ad-cta">
+    <a href="#">Explore Marina Fleet</a>
+  </div>
+</section>
+ <section id="sitemap-section">
+  <h1 style="font-size: 35px;">Sitemap</h1>
+  <div class="sitemap">
+    <ul class="tree">
+      <li>
+        <a href="#home" class="node">Home</a>
+        <ul class="children">
+          <li><a href="#fleets" class="node">Fleet</a></li>
+          <li><a href="#gallery" class="node">Gallery</a></li>
+          <li><a href="#about" class="node">About</a></li>
+          <li><a href="#reviews" class="node">Feedback</a></li>
+          <li><a href="#contact" class="node">Contact</a></li>
+          <li><a href="#faq" class="node">Queries</a></li>
+          <li><a href="#marina-ad" class="node">Facilities</a></li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+</section>
+  <footer class="marine-footer">
+  <div class="footer-wave"></div>
+  <div class="footer-container">
+    <div class="footer-box fade-up">
+      <h2 class="footer-logo">
+        Marina Fleet
+      </h2>
+      <p>
+        Experience luxury yachts, premium boats, and world-class marine services.
+        Sail with comfort, safety, and style.
+      </p>
+    </div>
+    <div class="footer-box fade-up delay1">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#fleets">Fleet</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Feedback</a></li>
+        <li><a href="#faq">Queries</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+        <li><a href="#marina-ad">Facilities</a></li>
+      </ul>
+    </div>
+    <div class="footer-box fade-up delay2">
+      <h3>Contact</h3>
+      <p><i class="fa-solid fa-location-dot"></i> Marina Bay, Karachi</p>
+      <p><i class="fa-solid fa-phone"></i> +92 300 1234567</p>
+      <p><i class="fa-solid fa-envelope"></i> info@marinafleet.com</p>
+      <div class="footer-socials">
+        <a href="https://wa.me/923001234567" target="_blank" class="wa">
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <a href="#" class="fb">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <a href="#" class="ig">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="#" class="tw">
+          <i class="fa-brands fa-twitter"></i>
+        </a>
+        <a href="#" class="yt">
+          <i class="fa-brands fa-youtube"></i>
+        </a>
+      </div>
+    </div>
+    <div class="footer-box fade-up delay3">
+      <h3>Newsletter</h3>
+      <p>Get latest yacht & boat updates</p>
+      <form class="footer-newsletter">
+        <input type="email" placeholder="Your Email">
+        <button>Subscribe</button>
+      </form>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © 2025 Marina Fleet — All Rights Reserved
+  </div>
+</footer>
+</body>
+</html>
+<script src="app.js"></script>
